@@ -39,7 +39,7 @@ function ProjectsSection() {
       </StopPanel>
       {projectStops.map((stop) => (
         <StopPanel key={stop.id} stopId={stop.id} variant="wide">
-          <ProjectPanel project={FEATURED_PROJECTS[stop.itemIndex]} />
+          <ProjectPanel key={stop.id} project={FEATURED_PROJECTS[stop.itemIndex]} />
         </StopPanel>
       ))}
       <StopPanel stopId={SECTION_IDS.otherProjects} size="compact" variant="wide">

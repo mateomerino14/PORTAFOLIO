@@ -32,3 +32,7 @@ export const WithCode = {
 export const WithModel = {
   args: {project: projectNamed('Capilla con bibliotecaria en 3D')},
 };
+
+export const WithVersions = {
+  args: {project: projectNamed('Sistema Cafebar')},
+};

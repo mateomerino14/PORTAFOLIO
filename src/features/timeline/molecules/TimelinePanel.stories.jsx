@@ -31,7 +31,7 @@ export const Freelance = {
   args: {
     entry: freelance,
     relatedProjects: [
-      {id: 'proyecto-2', label: 'Sistema Cafebar · Web y escritorio', meta: 'Cliente freelance · Web y escritorio'},
+      {id: 'proyecto-2', label: 'Sistema Cafebar', meta: 'Cliente freelance · Web, escritorio y Python'},
     ],
   },
 };

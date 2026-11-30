@@ -1,6 +1,9 @@
 import {ChevronRight, Lock} from 'lucide-react';
 import TechList from '../../../components/ui/TechList';
 import ProjectLink from '../atoms/ProjectLink';
+import VersionTabs from '../atoms/VersionTabs';
+import useActiveTab from '../hooks/useActiveTab';
+import {projectVersion} from '../utils/projectSummary';
 import ProjectMedia from './ProjectMedia';
 
 const styles = {
@@ -23,28 +26,31 @@ const lockSize = 12;
 const metaSeparator = ' · ';
 
 function ProjectPanel({project}) {
+  const {activeTab, selectTab} = useActiveTab();
+  const shown = projectVersion(project, activeTab);
   return (
     <article className={styles.layout}>
       <div>
+        {project.versions && <VersionTabs versions={project.versions} activeIndex={activeTab} onSelect={selectTab} />}
         <p className={styles.meta}>
-          <span className={styles.context}>{project.context}</span>
+          <span className={styles.context}>{shown.context}</span>
           {metaSeparator}
-          {project.kind}
+          {shown.kind}
         </p>
-        <h3 className={styles.title}>{project.title}</h3>
-        <p className={styles.description}>{project.description}</p>
+        <h3 className={styles.title}>{shown.title}</h3>
+        <p className={styles.description}>{shown.description}</p>
         <ul className={styles.highlights}>
-          {project.highlights.map((highlight) => (
+          {shown.highlights.map((highlight) => (
             <li key={highlight} className={styles.highlight}>
               <ChevronRight size={bulletSize} className={styles.bullet} />
               {highlight}
             </li>
           ))}
         </ul>
-        <TechList items={project.tags} className={styles.tags} />
+        <TechList items={shown.tags} className={styles.tags} />
         <div className={styles.links}>
-          {project.links.map((link) => <ProjectLink key={link.href} href={link.href} label={link.label} />)}
-          {project.isPrivateCode && (
+          {shown.links.map((link) => <ProjectLink key={link.href} href={link.href} label={link.label} />)}
+          {shown.isPrivateCode && (
             <span className={styles.privateCode}>
               <Lock size={lockSize} aria-hidden="true" />
               Código privado
@@ -53,7 +59,7 @@ function ProjectPanel({project}) {
         </div>
       </div>
       <div className={styles.media}>
-        <ProjectMedia key={project.title} blocks={project.media} title={project.title} />
+        <ProjectMedia key={`${shown.title}-${activeTab}`} blocks={shown.media} title={shown.title} />
       </div>
     </article>
   );

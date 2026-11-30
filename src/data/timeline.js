@@ -52,7 +52,7 @@ export const TIMELINE = [
       'Despliegue, impresión en ticketeras térmicas y reportes automáticos por correo.',
     ],
     tags: ['React', 'Node.js', 'Express', 'PostgreSQL', 'Electron', 'Python'],
-    projects: ['Sistema Cafebar · Web y escritorio', 'Sistema Cafebar · Escritorio en Python', 'Brasa Brava'],
+    projects: ['Sistema Cafebar', 'Brasa Brava'],
     photos: [{src: 'timeline/carta-conformidad-cafe.webp', caption: 'Carta de conformidad del cliente por el Sistema Cafebar'}],
   },
   {

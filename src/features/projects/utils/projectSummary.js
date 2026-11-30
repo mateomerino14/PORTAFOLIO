@@ -14,3 +14,10 @@ export const coverImage = (project) => {
 };
 
 export const projectMeta = (project) => [project.context, project.kind].join(metaSeparator);
+
+export const projectVersion = (project, versionIndex) => {
+  if (project.versions) {
+    return {...project, ...project.versions[versionIndex]};
+  }
+  return project;
+};

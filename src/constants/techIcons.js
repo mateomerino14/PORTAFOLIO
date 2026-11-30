@@ -2,11 +2,11 @@ import {
   siAngular, siAnsible, siArduino, siAstro, siBlender, siBootstrap, siC, siCisco, siCplusplus, siCss, siDocker, siDotnet, siElectron, siExpress,
   siFigma, siFirebase, siGodotengine, siFramer, siGit, siGithubactions, siGoogle, siGooglegemini, siHtml5, siJavascript, siJsonwebtokens, siLinux, siMariadb,
   siMongodb, siMysql, siNestjs, siNodedotjs, siNumpy, siOpenjdk, siPaddlepaddle, siPandas, siPhp, siPostgresql, siPostman,
-  siPython, siQt, siR, siReact, siRust, siScikitlearn, siSqlite, siStorybook, siSupabase, siSvg, siTailwindcss, siTauri, siThreedotjs, siTypescript, siVitest, siVuedotjs,
+  siPython, siQt, siR, siReact, siRust, siScikitlearn, siSqlite, siStorybook, siStreamlit, siSvelte, siSupabase, siSvg, siTailwindcss, siTauri, siThreedotjs, siTypescript, siVitest, siVuedotjs, siWebassembly,
 } from 'simple-icons';
 import {
   AppWindow, AudioWaveform, Binary, BrainCircuit, Cable, ChartColumn, ChartPie, Code, Database, FileCode, Languages, Mail, Mic, Network, RefreshCcw,
-  ScanText, Sheet, Sigma, Trophy, Users, Webhook, Workflow,
+  ScanText, Sheet, Sigma, TestTube, Trophy, Users, Webhook, Workflow,
 } from 'lucide-react';
 
 export const BRAND_ICONS = {
@@ -65,6 +65,9 @@ export const BRAND_ICONS = {
   'Ansible': siAnsible,
   'Linux': siLinux,
   'scikit-learn': siScikitlearn,
+  'SvelteKit': siSvelte,
+  'WebAssembly': siWebassembly,
+  'Streamlit': siStreamlit,
 };
 
 export const FALLBACK_ICONS = {
@@ -95,6 +98,8 @@ export const FALLBACK_ICONS = {
   'Inglés': Languages,
   'Programación competitiva': Trophy,
   'Comunidad': Users,
+  'Playwright': TestTube,
+  'Compiladores': Binary,
 };
 
 export const DEFAULT_TECH_ICON = Code;

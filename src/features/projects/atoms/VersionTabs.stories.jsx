@@ -11,7 +11,7 @@ export default {
     },
   },
   args: {
-    versions: [{label: 'Web y escritorio'}, {label: 'Python'}],
+    versions: [{label: 'Versión actual'}, {label: 'Primera versión'}],
     activeIndex: 0,
     onSelect: () => {},
   },

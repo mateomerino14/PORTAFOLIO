@@ -48,7 +48,7 @@ export const PROJECTS = [
     tags: ['React', 'Node.js', 'Express', 'Supabase', 'PostgreSQL', 'Electron', 'Python', 'PyQt', 'SQLite', 'Pandas'],
     versions: [
       {
-        label: 'Web y escritorio',
+        label: 'Versión actual',
         context: 'Cliente freelance · Entregado',
         kind: 'Web y escritorio',
         description: 'Sistema de gestión de un café temático con dos versiones: primero una aplicación web con Supabase y luego su conversión a la aplicación de escritorio que usa hoy el local. Cubre caja por mesas, pedidos a cocina, inventario, promociones, empleados y reportes.',
@@ -76,7 +76,7 @@ export const PROJECTS = [
         ],
       },
       {
-        label: 'Python',
+        label: 'Primera versión',
         context: 'Cliente freelance · Primera versión',
         kind: 'Escritorio en Python',
         description: 'Primera versión del sistema del café, hecha como aplicación de escritorio en Python antes de pasar a las versiones web y de escritorio. Cubre ventas por mesa, cocina, inventario de ingredientes, productos, promociones, empleados con permisos por cargo y reportes.',

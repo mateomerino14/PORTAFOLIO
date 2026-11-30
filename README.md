@@ -50,7 +50,7 @@ npm run build-storybook     # sitio estático de Storybook
 | Certificaciones | Resumen general y una parada por área (profesionales, diplomados, datos e IA, desarrollo de software, competencias y comunidad, idiomas) con sus certificados escaneados |
 | Contacto | Correo para copiar, enlace que abre la app de correo, redes y tarjeta con foto y hora local |
 
-El CV en PDF se descarga desde la barra de navegación y desde el menú del celular.
+El CV en PDF se descarga en español o en inglés desde la barra de navegación y desde el menú del celular.
 
 ## Arquitectura
 
@@ -133,7 +133,8 @@ public/
 ├── school/              Diplomas y títulos del colegio
 ├── awards/, timeline/   Fotos y diplomas de reconocimientos y de la trayectoria
 ├── profile/             Foto de perfil
-└── cv-mateo-merino.pdf  CV que se descarga desde la página
+├── cv-mateo-merino.pdf     CV en español que se descarga desde la página
+└── cv-mateo-merino-en.pdf  CV en inglés
 ```
 
 ## Contenido

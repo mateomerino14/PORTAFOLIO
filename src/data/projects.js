@@ -48,7 +48,7 @@ export const PROJECTS = [
     tags: ['React', 'Node.js', 'Express', 'Supabase', 'PostgreSQL', 'Electron', 'Python', 'PyQt', 'SQLite', 'Pandas'],
     versions: [
       {
-        label: 'Web y escritorio · 2026',
+        label: 'Web y escritorio',
         context: 'Cliente freelance · Entregado',
         kind: 'Web y escritorio',
         description: 'Sistema de gestión de un café temático con dos versiones: primero una aplicación web con Supabase y luego su conversión a la aplicación de escritorio que usa hoy el local. Cubre caja por mesas, pedidos a cocina, inventario, promociones, empleados y reportes.',
@@ -76,7 +76,7 @@ export const PROJECTS = [
         ],
       },
       {
-        label: 'Escritorio en Python · 2025',
+        label: 'Python',
         context: 'Cliente freelance · Primera versión',
         kind: 'Escritorio en Python',
         description: 'Primera versión del sistema del café, hecha como aplicación de escritorio en Python antes de pasar a las versiones web y de escritorio. Cubre ventas por mesa, cocina, inventario de ingredientes, productos, promociones, empleados con permisos por cargo y reportes.',
@@ -130,8 +130,6 @@ export const PROJECTS = [
           {src: 'projects/brasa-brava/inicio.webp', caption: 'Página principal con el resumen del día de caja, cocina e inventario'},
           {src: 'projects/brasa-brava/caja.webp', caption: 'Caja: pedido de una mesa con productos, combos y promociones del día'},
           {src: 'projects/brasa-brava/cobro.webp', caption: 'Cobro con ticket, efectivo, QR o pago mixto y cálculo del cambio'},
-          {src: 'projects/brasa-brava/familia.webp', caption: 'Familia: catálogo de productos y promociones por categoría'},
-          {src: 'projects/brasa-brava/promociones.webp', caption: 'Promociones con vigencia, horarios y descuento'},
           {src: 'projects/brasa-brava/inventario.webp', caption: 'Inventario de insumos con cantidades, nivel de aviso y lista por reponer'},
         ],
       },
@@ -246,13 +244,10 @@ export const PROJECTS = [
         note: 'Capturas de la aplicación de escritorio real, con una farmacia de ejemplo y casi un mes de ventas.',
         images: [
           {src: 'projects/sistema-farmacia/inicio-sesion.webp', caption: 'Inicio de sesión con bloqueo tras varios intentos fallidos'},
-          {src: 'projects/sistema-farmacia/inicio.webp', caption: 'Pantalla principal con el medallón de la farmacia y los avisos de stock y vencimientos'},
           {src: 'projects/sistema-farmacia/vender.webp', caption: 'Venta con varias presentaciones, receta médica y cobro en efectivo, QR, tarjeta o mixto'},
           {src: 'projects/sistema-farmacia/inventario.webp', caption: 'Inventario con stock por lote, mínimo, precios por presentación y vencimientos'},
-          {src: 'projects/sistema-farmacia/compras.webp', caption: 'Historial de compras a proveedores, al contado y a crédito, con la deuda pendiente'},
           {src: 'projects/sistema-farmacia/reporte-ventas.webp', caption: 'Reporte de ventas del mes por día, forma de cobro y producto'},
           {src: 'projects/sistema-farmacia/reporte-ganancia.webp', caption: 'Ganancia y margen calculados con el costo de cada lote vendido'},
-          {src: 'projects/sistema-farmacia/vencimientos.webp', caption: 'Lotes por vencer en los próximos 90 días, valorizados al costo'},
         ],
       },
     ],

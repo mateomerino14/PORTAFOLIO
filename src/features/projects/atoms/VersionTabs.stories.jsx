@@ -11,7 +11,7 @@ export default {
     },
   },
   args: {
-    versions: [{label: 'Web y escritorio · 2026'}, {label: 'Escritorio en Python · 2025'}],
+    versions: [{label: 'Web y escritorio'}, {label: 'Python'}],
     activeIndex: 0,
     onSelect: () => {},
   },

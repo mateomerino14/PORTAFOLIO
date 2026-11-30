@@ -304,7 +304,7 @@ export const PROJECTS = [
     cover: 'projects/maison-brumaire/portada.webp',
     context: 'Proyecto personal · Sitio en vivo',
     kind: 'Web 3D',
-    description: 'Tienda ficticia de tés franceses contada con una escena 3D que avanza con el scroll: la tetera humea en la bruma, la lata se abre y suelta las hojas, la colección surge de la niebla y la tetera sirve una taza.',
+    description: 'Tienda ficticia de tés franceses contada con una escena 3D que avanza con el scroll, como una vitrina de madera de noche con un foco cálido sobre cada pieza: la tetera humea, la lata se abre y suelta las hojas, la colección se ilumina y la tetera sirve una taza.',
     highlights: [
       'Cámara que interpola entre poses por parada, con ajuste propio para celular',
       'Modelos hechos con scripts de Blender en Python y exportados a glTF',
@@ -318,10 +318,10 @@ export const PROJECTS = [
         label: 'Capturas',
         note: 'Capturas del sitio publicado. La marca y los productos son ficticios.',
         images: [
-          {src: 'projects/maison-brumaire/portada.webp', caption: 'Portada con la tetera y la taza en la bruma'},
+          {src: 'projects/maison-brumaire/portada.webp', caption: 'Portada con la tetera y la taza bajo el foco de la vitrina'},
           {src: 'projects/maison-brumaire/lata.webp', caption: 'La lata se abre como un cofre'},
           {src: 'projects/maison-brumaire/hojas.webp', caption: 'Las hojas de té vuelan en espiral'},
-          {src: 'projects/maison-brumaire/coleccion.webp', caption: 'La colección de otoño con el carrito de demostración'},
+          {src: 'projects/maison-brumaire/coleccion.webp', caption: 'La colección después del anochecer, con el carrito de demostración'},
           {src: 'projects/maison-brumaire/ritual.webp', caption: 'El ritual: la tetera sirve el té'},
         ],
       },

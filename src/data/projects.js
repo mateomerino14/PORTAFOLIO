@@ -218,8 +218,8 @@ export const PROJECTS = [
   {
     title: 'Sistema Farmacia',
     isFeatured: true,
-    cover: 'projects/sistema-farmacia/inicio.webp',
-    context: 'Proyecto propio · Versión 1.0',
+    cover: 'projects/sistema-farmacia/reporte-ventas.webp',
+    context: 'Proyecto propio · Versión 1.0.1',
     kind: 'Escritorio',
     description: 'Sistema de escritorio para farmacias independientes: inventario por lotes con vencimiento, compras a proveedores, ventas con receta, reportes, respaldos y empleados con permisos. Está preparado para migrar a la web con el mismo núcleo.',
     highlights: [
@@ -234,13 +234,16 @@ export const PROJECTS = [
       {
         type: MEDIA_TYPES.gallery,
         label: 'Capturas',
-        note: 'Capturas del manual de usuario, con datos de ejemplo.',
+        note: 'Capturas de la aplicación de escritorio real, con una farmacia de ejemplo y casi un mes de ventas.',
         images: [
           {src: 'projects/sistema-farmacia/inicio-sesion.webp', caption: 'Inicio de sesión con bloqueo tras varios intentos fallidos'},
-          {src: 'projects/sistema-farmacia/inicio.webp', caption: 'Pantalla principal con accesos a ventas, productos y avisos'},
-          {src: 'projects/sistema-farmacia/ventas.webp', caption: 'Venta con cobro en efectivo, QR, tarjeta o mixto'},
-          {src: 'projects/sistema-farmacia/inventario.webp', caption: 'Inventario con stock, lotes y vencimientos'},
-          {src: 'projects/sistema-farmacia/reportes.webp', caption: 'Reporte de ventas por día con exportación a Excel y PDF'},
+          {src: 'projects/sistema-farmacia/inicio.webp', caption: 'Pantalla principal con el medallón de la farmacia y los avisos de stock y vencimientos'},
+          {src: 'projects/sistema-farmacia/vender.webp', caption: 'Venta con varias presentaciones, receta médica y cobro en efectivo, QR, tarjeta o mixto'},
+          {src: 'projects/sistema-farmacia/inventario.webp', caption: 'Inventario con stock por lote, mínimo, precios por presentación y vencimientos'},
+          {src: 'projects/sistema-farmacia/compras.webp', caption: 'Historial de compras a proveedores, al contado y a crédito, con la deuda pendiente'},
+          {src: 'projects/sistema-farmacia/reporte-ventas.webp', caption: 'Reporte de ventas del mes por día, forma de cobro y producto'},
+          {src: 'projects/sistema-farmacia/reporte-ganancia.webp', caption: 'Ganancia y margen calculados con el costo de cada lote vendido'},
+          {src: 'projects/sistema-farmacia/vencimientos.webp', caption: 'Lotes por vencer en los próximos 90 días, valorizados al costo'},
         ],
       },
     ],

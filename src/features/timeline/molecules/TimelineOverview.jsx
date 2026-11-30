@@ -17,6 +17,7 @@ const styles = {
 const barColors = {
   freelance: 'bg-accent',
   internship: 'bg-accent',
+  research: 'bg-signal',
   work: 'bg-signal',
   education: 'bg-gradient-to-r from-signal/60 to-signal',
 };

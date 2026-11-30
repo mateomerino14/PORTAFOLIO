@@ -13,7 +13,7 @@ const styles = {
   icon: 'text-accent',
   label: 'flex-1 font-medium',
   chevron: 'text-fog/50',
-  footer: 'border-t border-line p-4',
+  footer: 'grid grid-cols-2 gap-3 border-t border-line p-4',
   cvLink: 'flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-4 py-3 text-sm font-semibold text-ink',
 };
 
@@ -29,7 +29,7 @@ const indexDigits = 2;
 
 const formatIndex = (position) => String(position + 1).padStart(indexDigits, '0');
 
-function MobileMenu({isOpen, items, activeId, cvUrl, cvFileName, onNavigate, onClose}) {
+function MobileMenu({isOpen, items, activeId, cvFiles, onNavigate, onClose}) {
   return (
     <AnimatePresence>
       {isOpen && (
@@ -53,10 +53,12 @@ function MobileMenu({isOpen, items, activeId, cvUrl, cvFileName, onNavigate, onC
               })}
             </ul>
             <div className={styles.footer}>
-              <a href={cvUrl} download={cvFileName} target="_blank" rel="noreferrer" className={styles.cvLink}>
-                <Download size={iconSize} />
-                Descargar CV
-              </a>
+              {cvFiles.map((file) => (
+                <a key={file.id} href={file.url} download={file.fileName} target="_blank" rel="noreferrer" aria-label={`Descargar CV en ${file.label}`} className={styles.cvLink}>
+                  <Download size={iconSize} />
+                  CV {file.label}
+                </a>
+              ))}
             </div>
           </motion.nav>
         </>

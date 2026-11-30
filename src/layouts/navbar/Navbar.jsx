@@ -20,7 +20,9 @@ const styles = {
   logo: 'grid h-8 w-8 place-items-center rounded-lg bg-accent font-mono text-sm text-ink',
   brandName: 'hidden sm:inline',
   actions: 'flex items-center gap-2',
-  cvLink: 'hidden items-center gap-2 rounded-lg border border-line px-4 py-2 text-sm font-medium transition-colors hover:border-accent hover:text-accent sm:flex',
+  cvGroup: 'hidden items-center gap-1 rounded-lg border border-line py-1 pr-1 pl-3 text-sm sm:flex',
+  cvLabel: 'mr-1 flex items-center gap-2 font-medium',
+  cvLink: 'rounded-md px-2.5 py-1 font-mono text-xs text-fog transition-colors hover:bg-accent hover:text-ink',
 };
 
 const scrollThresholdPx = 40;
@@ -51,15 +53,22 @@ function Navbar() {
           </button>
           <NavLinks items={NAV_ITEMS} activeId={activeId} onNavigate={handleNavigate} />
           <div className={styles.actions}>
-            <a href={PROFILE.cvUrl} download={PROFILE.cvFileName} target="_blank" rel="noreferrer" className={styles.cvLink}>
-              <Download size={downloadIconSize} />
-              Descargar CV
-            </a>
+            <div className={styles.cvGroup}>
+              <span className={styles.cvLabel}>
+                <Download size={downloadIconSize} />
+                CV
+              </span>
+              {PROFILE.cvFiles.map((file) => (
+                <a key={file.id} href={file.url} download={file.fileName} target="_blank" rel="noreferrer" aria-label={`Descargar CV en ${file.label}`} title={file.label} className={styles.cvLink}>
+                  {file.shortLabel}
+                </a>
+              ))}
+            </div>
             <MenuToggle isOpen={isMenuOpen} onToggle={() => setIsMenuOpen((previous) => !previous)} />
           </div>
         </nav>
       </motion.header>
-      <MobileMenu isOpen={isMenuOpen} items={NAV_ITEMS} activeId={activeId} cvUrl={PROFILE.cvUrl} cvFileName={PROFILE.cvFileName} onNavigate={handleNavigate} onClose={() => setIsMenuOpen(false)} />
+      <MobileMenu isOpen={isMenuOpen} items={NAV_ITEMS} activeId={activeId} cvFiles={PROFILE.cvFiles} onNavigate={handleNavigate} onClose={() => setIsMenuOpen(false)} />
     </>
   );
 }

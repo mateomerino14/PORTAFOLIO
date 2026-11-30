@@ -15,8 +15,10 @@ export const PROFILE = {
   photo: 'profile/retrato.webp',
   timeZone: 'America/La_Paz',
   availability: ['Prácticas', 'Proyectos freelance', 'Trabajo en equipo'],
-  cvUrl: 'cv-mateo-merino.pdf',
-  cvFileName: 'CV-Mateo-Merino.pdf',
+  cvFiles: [
+    {id: 'es', label: 'Español', shortLabel: 'ES', url: 'cv-mateo-merino.pdf', fileName: 'CV-Mateo-Merino-ES.pdf'},
+    {id: 'en', label: 'English', shortLabel: 'EN', url: 'cv-mateo-merino-en.pdf', fileName: 'CV-Mateo-Merino-EN.pdf'},
+  ],
   headline: 'Construyo aplicaciones web y convierto datos en decisiones. Termino Ingeniería Informática en la UMSS por excelencia académica, con la Medalla de Oro al mejor promedio de mi carrera.',
   about: [
     'Termino Ingeniería Informática en la Universidad Mayor de San Simón en diciembre de 2026, con egreso por excelencia académica. En 2026 recibí la Medalla de Oro al mejor promedio de la carrera, y en 2024 estuve entre los 3 mejores estudiantes de la Facultad de Ciencias y Tecnología.',

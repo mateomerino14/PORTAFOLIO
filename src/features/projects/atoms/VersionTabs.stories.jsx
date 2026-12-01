@@ -11,7 +11,7 @@ export default {
     },
   },
   args: {
-    versions: [{label: 'Versión actual'}, {label: 'Primera versión'}],
+    versions: [{label: 'Web y escritorio'}, {label: 'Escritorio'}],
     activeIndex: 0,
     onSelect: () => {},
   },

@@ -29,7 +29,7 @@ export const PROFILE = {
 };
 
 export const STATS = [
-  {id: 'average', value: 84.68, decimals: 2, prefix: '', suffix: '', label: 'Promedio académico /100'},
+  {id: 'average', value: 83.08, decimals: 2, prefix: '', suffix: '', label: 'Promedio académico /100'},
   {id: 'ranking', value: 1, decimals: 0, prefix: '', suffix: '.er', label: 'Lugar en Ingeniería Informática 2026 · Medalla de Oro'},
   {id: 'teaching', value: 1, decimals: 0, prefix: '', suffix: '', label: 'Año como asistente de cátedra'},
   {id: 'training', value: 1500, decimals: 0, prefix: '', suffix: '+', label: 'Horas de formación certificada'},

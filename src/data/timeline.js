@@ -110,7 +110,7 @@ export const TIMELINE = [
     place: 'Universidad Mayor de San Simón',
     type: 'education',
     points: [
-      'Egreso por excelencia académica en diciembre de 2026, con promedio 84.68/100.',
+      'Egreso por excelencia académica en diciembre de 2026, con promedio 83.08/100.',
       'Programación, Estructuras de Datos, Bases de Datos, Teoría de Grafos, Redes, Desarrollo Web y Taller de Ingeniería de Software.',
     ],
     projects: ['SansiStore', 'EXPRESA · Analizador de comunicación', 'Despliegue con Ansible en openSUSE', 'Gestor de portafolios profesionales', 'Sitio web del Centro MEMI', 'Chat grupal con sockets', 'Capilla con bibliotecaria en 3D', 'Diagramador de flujo SVG', 'Landing page Academia Digital Pro', 'Simulación de sistemas en R'],

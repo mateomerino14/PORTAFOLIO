@@ -11,7 +11,7 @@ export default {
     },
   },
   args: {
-    target: 84.68,
+    target: 83.08,
     decimals: 2,
     prefix: '',
     suffix: '',
